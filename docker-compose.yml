@@ -1,0 +1,10 @@
+services:
+  tryon-studio:
+    build: .
+    container_name: tryon-studio
+    ports:
+      - "7861:7860"
+    volumes:
+      - ./config.json:/app/config.json
+      - ./data:/app/data
+    restart: unless-stopped

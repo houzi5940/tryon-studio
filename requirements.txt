@@ -1,0 +1,5 @@
+gradio>=5,<7
+alibabacloud-aidge20260428>=5.15,<6
+oss2>=2.18,<3
+requests>=2.31
+pillow>=10
